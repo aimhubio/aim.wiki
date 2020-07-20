@@ -5,5 +5,6 @@ This is the Aim wiki. Please contribute!
 - [Contributing](https://github.com/aimhubio/aim/wiki/contributing): learn about how to contribute to Aim
 
 # Questions, answers, discussion
-[TODO]
+- [FAQ](https://github.com/aimhubio/aim/wiki/FAQ)
+- [Community Resources](https://github.com/aimhubio/aim/wiki/Community-Resources)
 
